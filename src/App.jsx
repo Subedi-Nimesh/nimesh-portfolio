@@ -1,20 +1,25 @@
+
+import Navbar from './components/layout/Navbar'
+import Footer from './components/layout/Footer'
+import Preloader from './components/layout/Preloader'
+import CustomCursor from './components/common/CustomCursor'
+import Hero from './sections/Hero/Hero'
+import About from './sections/About/About'
+
 function App() {
   return (
-    <main className="min-h-screen bg-background text-foreground">
-      <section className="flex min-h-screen flex-col items-center justify-center px-6 text-center">
-        <p className="mb-4 text-sm uppercase tracking-[0.3em] text-accent">
-          Full-Stack Developer & Technical Leader
-        </p>
+    <>
+      <Preloader />
+      <CustomCursor />
+      <Navbar />
 
-        <h1 className="font-display text-5xl font-bold tracking-tight sm:text-7xl">
-          Nimesh Subedi
-        </h1>
+      <main>
+        <Hero />
+        <About />
+      </main>
 
-        <p className="mt-6 max-w-xl text-muted">
-          If you can think it, I can build it.
-        </p>
-      </section>
-    </main>
+      <Footer />
+    </>
   )
 }
 
