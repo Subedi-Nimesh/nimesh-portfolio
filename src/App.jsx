@@ -6,6 +6,10 @@ import CustomCursor from './components/common/CustomCursor'
 import Hero from './sections/Hero/Hero'
 import About from './sections/About/About'
 import Expertise from './sections/Expertise/Expertise'
+import Projects from './sections/Projects/Projects'
+import Experience from './sections/Experience/Experience'
+import Education from './sections/Education/Education'
+import Contact from './sections/Contact/Contact'
 
 function App() {
   return (
@@ -18,6 +22,10 @@ function App() {
         <Hero />
         <About />
         <Expertise />
+        <Projects />
+        <Experience />
+        <Education />
+        <Contact />
       </main>
 
       <Footer />
